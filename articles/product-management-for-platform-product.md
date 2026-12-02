@@ -3,7 +3,8 @@ title: "統合管理ツールのプロダクトマネジメント"
 emoji: "🧱"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["プロダクトマネジメント", "プラットフォーム", "PdM"]
-published: false
+published: true
+published_at: 2026-12-03 00:00
 ---
 
 この記事は[セーフィー Advent Calendar](https://adventar.org/calendars/13063) 3日目の記事です。
