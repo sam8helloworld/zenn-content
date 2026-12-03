@@ -3,7 +3,7 @@ title: "統合管理ツールのプロダクトマネジメント"
 emoji: "🧱"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["プロダクトマネジメント", "プラットフォーム", "PdM"]
-published: true
+published: false
 published_at: 2026-12-03 00:00
 publication_name: safie_inc
 ---
