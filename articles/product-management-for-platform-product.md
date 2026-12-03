@@ -5,6 +5,7 @@ type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["プロダクトマネジメント", "プラットフォーム", "PdM"]
 published: true
 published_at: 2026-12-03 00:00
+publication_name: safie_inc
 ---
 
 この記事は[セーフィー Advent Calendar](https://adventar.org/calendars/13063) 3日目の記事です。
